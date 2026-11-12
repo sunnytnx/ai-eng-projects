@@ -84,6 +84,34 @@ PROJECTS_CATALOG: tuple[ProjectEntry, ...] = (
         15, "sse-stream-inspector", "Observability", 2025,
         "Chunk-safe SSE parser, tool-call assembler, and TTFT profiler",
     ),
+    ProjectEntry(
+        16, "mcp-tool-selector", "Safety & Context", 2026,
+        "Dynamic MCP tool registry and semantic top-k tool filter",
+    ),
+    ProjectEntry(
+        17, "context-budget-packer", "Safety & Context", 2026,
+        "Priority-aware context packer with extractive compression",
+    ),
+    ProjectEntry(
+        18, "prompt-injection-radar", "Safety & Context", 2026,
+        "Layered prompt-injection and exfiltration scanner",
+    ),
+    ProjectEntry(
+        19, "llm-judge-calibrator", "Evals", 2026,
+        "Position-swap debiased pairwise judge and Cohen's kappa",
+    ),
+    ProjectEntry(
+        20, "agent-trace-otel", "Observability", 2026,
+        "Nested OpenTelemetry-style span collector and trace differ",
+    ),
+    ProjectEntry(
+        21, "ai-eval-gate-ci", "Evals", 2026,
+        "CI/CD quality-gate CLI comparing candidates against golden baselines",
+    ),
+    ProjectEntry(
+        22, "ai-eng-projects", "Observability", 2026,
+        "Unified hub CLI, portfolio catalog, and trace explorer UI",
+    ),
 )
 
 
