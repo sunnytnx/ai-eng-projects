@@ -52,6 +52,38 @@ PROJECTS_CATALOG: tuple[ProjectEntry, ...] = (
         7, "structured-json-repair", "Reliability", 2024,
         "Malformed LLM JSON repair and schema validation retry loop",
     ),
+    ProjectEntry(
+        8, "react-agent-core", "Agents", 2025,
+        "ReAct loop with type-hint JSON Schema tools and loop guard",
+    ),
+    ProjectEntry(
+        9, "dag-workflow-agents", "Agents", 2025,
+        "DAG multi-agent planner and parallel wave executor",
+    ),
+    ProjectEntry(
+        10, "semantic-llm-router", "Routing & Caching", 2025,
+        "Exemplar semantic router across fast/balanced/reasoning tiers",
+    ),
+    ProjectEntry(
+        11, "semantic-prompt-cache", "Routing & Caching", 2025,
+        "Two-tier exact hash + semantic cache with LRU/TTL",
+    ),
+    ProjectEntry(
+        12, "pii-shield-redact", "Safety & Context", 2025,
+        "Luhn-validated PII/secret scanner and reversible vault",
+    ),
+    ProjectEntry(
+        13, "doc-table-extractor", "RAG", 2025,
+        "Markdown and HTML table extractor with type coercion",
+    ),
+    ProjectEntry(
+        14, "agent-memory-store", "Agents", 2025,
+        "Session compaction, SQLite backend, and temporal entity graph",
+    ),
+    ProjectEntry(
+        15, "sse-stream-inspector", "Observability", 2025,
+        "Chunk-safe SSE parser, tool-call assembler, and TTFT profiler",
+    ),
 )
 
 
