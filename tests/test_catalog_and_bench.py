@@ -15,3 +15,8 @@ def test_catalog_contains_all_22_projects() -> None:
         get_project("nonexistent")
 
 
+def test_benchmark_snapshot_and_markdown_report() -> None:
+    snap = run_suite_simulation()
+    assert snap.projects_count == 22
+    md = render_portfolio_markdown(snap)
+    assert "| 22 | `ai-eng-projects` |" in md
