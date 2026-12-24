@@ -27,3 +27,13 @@ def test_http_server_endpoints() -> None:
         httpd.server_close()
 
 
+def test_cli_and_quickstart(capsys) -> None:
+    assert main(["list", "--category", "Evals"]) == 0
+    evals = json.loads(capsys.readouterr().out)
+    assert len(evals) == 3
+
+    assert main(["summary", "--format", "markdown"]) == 0
+    assert "AI Engineering Suite Summary" in capsys.readouterr().out
+
+    proc = subprocess.run([sys.executable, "examples/quickstart.py"], text=True, capture_output=True)
+    assert proc.returncode == 0
